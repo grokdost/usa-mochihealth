@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://usa-mochihealth.onrender.com/sitemap.xml
